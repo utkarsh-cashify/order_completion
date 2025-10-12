@@ -1,0 +1,24 @@
+{
+  "model_name": "lightgbm",
+  "use_optuna": true,
+  "n_trials": 20,
+  "optimize_for": "accuracy",
+  "csv_path": "order_training_data.csv",
+  "target": "order_completed",
+  "test_size": 0.1,
+  "random_state": 42,
+  "drop_columns": [
+    "sq_id",
+    "service_number",
+    "customer_id",
+    "query_id",
+    "promotion_type",
+    "schedule_pickup_date",
+    "sq_complete_date",
+    "disposition",
+    "current_status",
+    "customer_cancel",
+    "product_name",
+    "city"
+  ]
+}
